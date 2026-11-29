@@ -1,6 +1,6 @@
 # Azure Cloud Shell Security Audit Tool
 
-> **Project moved.** The PowerShell audit moved to [Open Control Tools](https://github.com/ethanolivertroy/open-ctrl-tools) under `azure-cloud-shell-audit/`. Private usage of `ghcr.io/ethanolivertroy/azure-cloud-shell-audit` is unverified. Any existing image is retained at that registry path.
+> **Project moved.** The PowerShell audit moved to [Open Control Tools](https://github.com/ethanolivertroy/open-ctrl-tools/tree/main/auditors/azure-cloud-shell-audit) under `auditors/azure-cloud-shell-audit/`. Private usage of `ghcr.io/ethanolivertroy/azure-cloud-shell-audit` is unverified. Any existing image is retained at that registry path.
 
 A comprehensive security audit script designed to run directly in Azure Cloud Shell, checking for compliance with FedRAMP and NIST 800-53 standards while assessing impacts to the CIA (Confidentiality, Integrity, Availability) triad.
 
